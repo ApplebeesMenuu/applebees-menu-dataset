@@ -1,0 +1,111 @@
+category,dish,price_usd,calories
+Appetizers,Boneless Wings,13.99,660
+Appetizers,Brew Pub Pretzels & Beer Cheese Dip,11.99,1490
+Appetizers,Chicken Fajita Rollup,14.99,1500
+Appetizers,Chicken Quesadilla,10.99,1360
+Appetizers,Chicken Tenders,11.99,900
+Appetizers,Classic Bone-In Wings,14.99,990
+Appetizers,Crunchy Onion Rings,9.99,1330
+Appetizers,Fiesta Lime Chicken Queso Dip,11.99,920
+Appetizers,French Onion Soup,8.99,380
+Appetizers,Loaded Mozzarella Sticks,10.99,950
+Appetizers,Loaded Potato Soup,8.99,640
+Appetizers,Mozzarella Sticks,10.99,860
+Appetizers,Soups & Side Salads,Varies,
+Appetizers,Spinach & Artichoke Dip,11.99,990
+Appetizers,Tomato Basil Soup,8.99,330
+Appetizers,Ultimate Trio,16.99,
+Beverages,Brewed Iced Tea,2.99,5
+Beverages,Brewed Sweet Iced Tea,2.99,130
+Beverages,Dirty Fountain Sodas (base flavors),3.49,
+Beverages,"Dirty Fountain Sodas (premium: Cherry Charmed Pepsi, Passion Blue Dew, Mango Dream Dew)",5.29,
+Beverages,Dragon Fruit Margarita Mocktail,4.99,220
+Beverages,Graveyard Soda,5.99,300
+Beverages,Lemonade,2.49,150
+Beverages,Triple Cherry Shirley,2.99,190
+Bowls,Sesame Salmon Bowl,20.99,1100
+Bowls,Southwest Chicken Bowl,15.99,830
+Bowls,Tex-Mex Shrimp Bowl,15.99,710
+Burgers,Bourbon Street Mushroom Swiss Burger,15.99,1560
+Burgers,Classic Bacon Cheeseburger,14.99,1320
+Burgers,Classic Burger,12.99,1090
+Burgers,Classic Cheeseburger,13.99,1210
+Burgers,Grilled Cheese Cheeseburger,15.99,1610
+Burgers,Quesadilla Burger,15.99,1580
+Burgers,Whisky Bacon Burger,15.99,1590
+Chicken,Bourbon Street Chicken & Shrimp,19.99,800
+Chicken,Chicken Tenders Plate,13.99,1080
+Chicken,Chicken Tenders Platter,16.99,1400
+Chicken,Fiesta Lime Chicken,17.99,1190
+Chicken,Grilled Chicken Breast,16.99,550
+Chicken,Lemon Parmesan Chicken,17.49,1030
+Desserts,Brownie Bite,3.99,330
+Desserts,Oreo Cookie Shake,3.99,840
+Desserts,Triple Chocolate Meltdown,9.49,910
+Kids,Kids Cheesy Pizza,7.49,670
+Kids,Kids Chicken Quesadilla,7.49,360
+Kids,Kids Chicken Taco,7.49,220
+Kids,Kids Chicken Tenders,7.49,290
+Kids,Kids Classic Cheeseburger,7.49,570
+Kids,Kids Corn Dog,7.49,180
+Kids,Kids Grilled Cheese,7.49,580
+Kids,Kids Grilled Chicken Alfredo,7.49,680
+Kids,Kids Mac & Cheese,7.49,310
+Pasta,Blackened Shrimp & Andouille Sausage Penne,18.49,1470
+Pasta,Blackened Shrimp Alfredo,18.99,1320
+Pasta,Bourbon Street Chicken & Andouille Sausage Penne,17.99,1590
+Pasta,Breadsticks with Alfredo Sauce,7.99,1510
+Pasta,Chicken Alfredo,17.99,1440
+Pasta,Chicken Parmesan Fettuccine,17.99,1410
+Pasta,Four-Cheese Mac & Cheese with Honey Pepper Chicken Tenders,18.79,1360
+Pasta,Three-Cheese Chicken Penne,17.99,1350
+Ribs,Double-Glazed Baby Back Ribs,25.99,1260
+Ribs,Half Rack Double-Glazed Baby Back Ribs,21.99,760
+Ribs,Riblets Plate,14.99,940
+Ribs,Riblets Platter,17.99,1400
+Salads,Blackened Shrimp Caesar Salad,15.49,830
+Salads,Caesar Side Salad,6.99,220
+Salads,California Grilled Chicken Salad,16.49,500
+Salads,Crispy Chicken Tender Salad,15.99,1220
+Salads,Grilled Chicken Caesar Salad,16.49,950
+Salads,Grilled Chicken Tender Salad,15.99,1030
+Salads,Grilled Oriental Chicken Salad,15.49,1200
+Salads,House Side Salad,6.99,140
+Salads,Oriental Chicken Salad,15.49,1390
+Salads,Quesadilla Chicken Salad,16.99,2230
+Salads,Strawberry Balsamic Chicken Salad,16.99,470
+Sandwiches,Bacon Ranch Chicken Sandwich,15.99,1320
+Sandwiches,Bacon Ranch Grilled Chicken Sandwich,15.99,1190
+Sandwiches,Clubhouse Grille,15.99,1460
+Sandwiches,Spicy Honey Mustard Chicken Sandwich,15.99,1340
+Sandwiches,Spicy Honey Mustard Grilled Chicken Sandwich,15.99,1220
+Sandwiches,The Prime Rib Dipper,18.99,1440
+Sauces,Dressings,Varies,
+Sauces,Sauces,Varies,
+Sauces,Wing Sauces,Varies,
+Seafood,Blackened Cajun Salmon,21.99,690
+Seafood,Double Crunch Shrimp,19.99,1120
+Seafood,Hand-Battered Fish & Chips,20.99,1470
+Sides,4-Cheese Mac & Cheese,4.99,390
+Sides,Basket of Fries,2.99,640
+Sides,Basket of Waffle Fries,3.99,780
+Sides,Breadstick (1),1.49,180
+Sides,Buttery Fire-Roasted Corn,2.49,200
+Sides,Garlic Mashed Potatoes,2.49,260
+Sides,Garlicky Green Beans,2.49,150
+Sides,Loaded Garlic Mashed Potatoes,3.99,440
+Sides,Onion Rings,3.99,560
+Skillets,6 oz Top Sirloin Skillet,20.99,740
+Skillets,8 oz Top Sirloin Skillet,23.99,810
+Skillets,Bourbon Street Chicken & Shrimp Skillet,19.99,800
+Skillets,Bourbon Street Steak Skillet,23.99,820
+Skillets,Cheesy Chicken Skillet,12.99,1330
+Skillets,Chicken & Shrimp Scampi Skillet,20.99,840
+Skillets,Sizzlin' Butter Pecan Blondie,9.49,1020
+Skillets,Sizzlin' Caramel Apple Pie,9.49,1030
+Soups,Chicken Tortilla Soup,6.99,280
+Steaks,12 oz Ribeye,27.99,870
+Steaks,6 oz Top Sirloin,18.99,560
+Steaks,8 oz Top Sirloin,21.99,620
+Steaks,Bourbon Street Steak,23.99,820
+Steaks,Shrimp 'N Parmesan Sirloin,25.99,900

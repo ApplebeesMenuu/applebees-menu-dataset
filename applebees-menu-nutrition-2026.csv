@@ -1,0 +1,104 @@
+dish,price_usd,calories,fat,carbs,sodium,protein
+Loaded Mozzarella Sticks,10.99,950,not listed,not listed,not listed,not listed
+Mozzarella Sticks,10.99,860,44 g,76 g,"2,440 mg",41 g
+Boneless Wings,13.99,660,32 g,54 g,"1,720 mg",38 g
+Classic Bone-In Wings,14.99,990,20 g,3 g,960 mg,56 g
+Crunchy Onion Rings,9.99,1330,60 g,181 g,"3,200 mg",15 g
+Brew Pub Pretzels & Beer Cheese Dip,11.99,1490,49 g,146 g,"3,540 mg",34 g
+Spinach & Artichoke Dip,11.99,990,61 g,89 g,"2,340 mg",21 g
+Chicken Tenders,11.99,900,not listed,not listed,not listed,not listed
+Chicken Quesadilla,10.99,1360,75 g,74 g,"2,510 mg",48 g
+Chicken Fajita Rollup,14.99,1500,88 g,114 g,"3,610 mg",62 g
+Fiesta Lime Chicken Queso Dip,11.99,920,not listed,not listed,not listed,not listed
+Loaded Potato Soup,8.99,640,not listed,not listed,not listed,not listed
+French Onion Soup,8.99,380,21 g,26 g,"1,250 mg",16 g
+Tomato Basil Soup,8.99,330,12 g,22 g,"1,260 mg",5 g
+Sesame Salmon Bowl,20.99,1100,54 g,109 g,"2,090 mg",51 g
+Southwest Chicken Bowl,15.99,830,30 g,90 g,"1,730 mg",54 g
+Tex-Mex Shrimp Bowl,15.99,710,27 g,91 g,"1,760 mg",29 g
+12 oz Ribeye,27.99,870,43 g,46 g,"2,010 mg",76 g
+8 oz Top Sirloin,21.99,620,27 g,44 g,"2,000 mg",53 g
+6 oz Top Sirloin,18.99,560,25 g,43 g,"1,880 mg",42 g
+Bourbon Street Steak,23.99,820,48 g,47 g,"1,970 mg",52 g
+Shrimp 'N Parmesan Sirloin,25.99,900,52 g,48 g,"2,900 mg",66 g
+Riblets Platter,17.99,1400,82 g,73 g,"2,000 mg",94 g
+Riblets Plate,14.99,940,53 g,56 g,"1,510 mg",61 g
+Double-Glazed Baby Back Ribs,25.99,1260,73 g,68 g,"1,790 mg",84 g
+Half Rack Double-Glazed Baby Back Ribs,21.99,760,42 g,53 g,"1,300 mg",44 g
+Grilled Cheese Cheeseburger,15.99,1610,76 g,78 g,"3,230 mg",58 g
+Bourbon Street Mushroom Swiss Burger,15.99,1560,105 g,98 g,"2,340 mg",56 g
+Quesadilla Burger,15.99,1580,103 g,94 g,"3,470 mg",70 g
+Whisky Bacon Burger,15.99,1590,97 g,120 g,"3,070 mg",63 g
+Classic Bacon Cheeseburger,14.99,1320,80 g,95 g,"3,040 mg",58 g
+Classic Cheeseburger,13.99,1210,72 g,95 g,"2,670 mg",50 g
+Classic Burger,12.99,1090,61 g,93 g,"2,050 mg",43 g
+Lemon Parmesan Chicken,17.49,1030,63 g,69 g,"2,590 mg",47 g
+Bourbon Street Chicken & Shrimp,19.99,800,44 g,48 g,"2,650 mg",56 g
+Chicken Tenders Platter,16.99,1400,83 g,116 g,"3,090 mg",52 g
+Chicken Tenders Plate,13.99,1080,64 g,90 g,"2,430 mg",38 g
+Applebee's Fiesta Lime Chicken,17.99,1190,62 g,98 g,"3,670 mg",60 g
+Grilled Chicken Breast,16.99,550,22 g,43 g,"1,800 mg",49 g
+Chicken Parmesan Fettuccine,17.99,1410,71 g,94 g,"2,510 mg",56 g
+Bourbon Street Chicken & Andouille Sausage Penne,17.99,1590,83 g,86 g,"3,680 mg",82 g
+Blackened Shrimp & Andouille Sausage Penne,18.49,1470,81 g,87 g,"3,850 mg",57 g
+Four-Cheese Mac & Cheese with Honey Pepper Chicken Tenders,18.79,1360,55 g,159 g,"3,320 mg",56 g
+Three-Cheese Chicken Penne,17.99,1350,71 g,102 g,"2,760 mg",77 g
+Breadsticks with Alfredo Sauce,7.99,1510,90 g,139 g,"2,570 mg",38 g
+Blackened Shrimp Alfredo,18.99,1320,76 g,108 g,"2,970 mg",54 g
+Chicken Alfredo,17.99,1440,79 g,107 g,"2,860 mg",79 g
+Blackened Cajun Salmon,21.99,690,37 g,50 g,"1,940 mg",41 g
+Double Crunch Shrimp,19.99,1120,49 g,139 g,"3,940 mg",28 g
+Hand-Battered Fish & Chips,20.99,1470,95 g,115 g,"3,190 mg",42 g
+Spicy Honey Mustard Chicken Sandwich,15.99,1340,70 g,122 g,"3,260 mg",58 g
+Spicy Honey Mustard Grilled Chicken Sandwich,15.99,1220,62 g,106 g,"3,300 mg",62 g
+Bacon Ranch Chicken Sandwich,15.99,1320,72 g,110 g,"3,170 mg",58 g
+Bacon Ranch Grilled Chicken Sandwich,15.99,1190,64 g,93 g,"3,220 mg",63 g
+The Prime Rib Dipper,18.99,1440,74 g,124 g,"4,450 mg",73 g
+Clubhouse Grille,15.99,1460,81 g,129 g,"3,670 mg",56 g
+California Grilled Chicken Salad,16.49,500,19 g,23 g,"1,610 mg",53 g
+Strawberry Balsamic Chicken Salad,16.99,470,12 g,38 g,870 mg,48 g
+Quesadilla Chicken Salad,16.99,2230,127 g,82 g,"3,620 mg",122 g
+Crispy Chicken Tender Salad,15.99,1220,47 g,58 g,"1,580 mg",44 g
+Grilled Chicken Tender Salad,15.99,1030,29 g,37 g,"1,470 mg",60 g
+Oriental Chicken Salad,15.49,1390,47 g,82 g,"1,460 mg",40 g
+Grilled Oriental Chicken Salad,15.49,1200,29 g,61 g,"1,360 mg",56 g
+Blackened Shrimp Caesar Salad,15.49,830,54 g,57 g,"2,360 mg",32 g
+Grilled Chicken Caesar Salad,16.49,950,57 g,56 g,"2,250 mg",57 g
+Caesar Side Salad,6.99,220,17 g,13 g,440 mg,5 g
+House Side Salad,6.99,140,7 g,14 g,230 mg,6 g
+Cheesy Chicken Skillet,12.99,1330,85 g,71 g,"3,030 mg",72 g
+Chicken & Shrimp Scampi Skillet,20.99,840,49 g,48 g,"2,700 mg",57 g
+6 oz Top Sirloin Skillet,20.99,740,45 g,46 g,"2,200 mg",43 g
+8 oz Top Sirloin Skillet,23.99,810,47 g,46 g,"2,330 mg",54 g
+Bourbon Street Chicken & Shrimp Skillet,19.99,800,not listed,not listed,not listed,not listed
+Bourbon Street Steak Skillet,23.99,820,not listed,not listed,not listed,not listed
+Sizzlin' Caramel Apple Pie,9.49,1030,45 g,151 g,980 mg,8 g
+Sizzlin' Butter Pecan Blondie,9.49,1020,57 g,115 g,390 mg,13 g
+Oreo Cookie Shake,3.99,840,41 g,104 g,410 mg,15 g
+Triple Chocolate Meltdown,9.49,910,48 g,116 g,640 mg,12 g
+Brownie Bite,3.99,330,15 g,48 g,190 mg,4 g
+Kids Cheesy Pizza,7.49,670,27 g,85 g,"1,310 mg",25 g
+Kids Chicken Tenders,7.49,290,17 g,17 g,710 mg,19 g
+Kids Chicken Quesadilla,7.49,360,18 g,33 g,710 mg,16 g
+Kids Corn Dog,7.49,180,9 g,19 g,400 mg,7 g
+Kids Grilled Chicken Alfredo,7.49,680,42 g,41 g,"1,320 mg",34 g
+Kids Chicken Taco,7.49,220,7 g,18 g,560 mg,19 g
+Kids Mac & Cheese,7.49,310,9 g,44 g,830 mg,11 g
+Kids Classic Cheeseburger,7.49,570,35 g,39 g,"1,170 mg",25 g
+Kids Grilled Cheese,7.49,580,not listed,not listed,not listed,not listed
+Lemonade,2.49,150,not listed,not listed,not listed,not listed
+Brewed Iced Tea,2.99,5,0 g,2 g,5 mg,0 g
+Brewed Sweet Iced Tea,2.99,130,0 g,23 g,10 mg,0 g
+Triple Cherry Shirley,2.99,190,0 g,47 g,30 mg,0 g
+Dragon Fruit Margarita Mocktail,4.99,220,0 g,55 g,50 mg,0 g
+Graveyard Soda,5.99,300,not listed,not listed,not listed,not listed
+Breadstick (1),1.49,180,7 g,25 g,250 mg,4 g
+Basket of Fries,2.99,640,30 g,84 g,"1,580 mg",10 g
+Basket of Waffle Fries,3.99,780,47 g,80 g,"1,830 mg",3 g
+Onion Rings,3.99,560,30 g,66 g,"1,170 mg",7 g
+Garlic Mashed Potatoes,2.49,260,11 g,37 g,720 mg,5 g
+Loaded Garlic Mashed Potatoes,3.99,440,26 g,40 g,910 mg,10 g
+4-Cheese Mac & Cheese,4.99,390,18 g,39 g,"1,160 mg",18 g
+Garlicky Green Beans,2.49,150,12 g,8 g,420 mg,2 g
+Chicken Tortilla Soup,6.99,280,15 g,26 g,930 mg,11 g
+Buttery Fire-Roasted Corn,2.49,200,12 g,18 g,370 mg,3 g
